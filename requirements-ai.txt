@@ -1,0 +1,8 @@
+# Optional extras. Install these on Python 3.10, 3.11, or 3.12.
+# TensorFlow, FAISS, and LangChain do not reliably support newer Python versions.
+tensorflow>=2.16
+faiss-cpu>=1.8
+langchain>=0.3
+langchain-community>=0.3
+sentence-transformers>=3.0
+huggingface_hub>=0.24
