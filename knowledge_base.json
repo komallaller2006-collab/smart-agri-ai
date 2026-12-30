@@ -1,0 +1,100 @@
+[
+  {
+    "id": "npk",
+    "topic": "What NPK means",
+    "text_en": "NPK is the label on a fertilizer bag. N means nitrogen, which keeps leaves green. P means phosphorus, which helps roots, flowers, and early growth. K means potassium, which helps grain fill, fruit quality, and disease tolerance. A soil test tells you which one is low. Do not add all three just because the bag is cheap.",
+    "text_hi": "NPK खाद के थैले पर लिखा होता है। N नाइट्रोजन है, पत्तियाँ हरी रखती है। P फॉस्फोरस है, जड़ और फूल के लिए। K पोटाश है, दाना, फल और बीमारी सहने की ताकत के लिए। मिट्टी जाँच बताती है कि कौन सा कम है। बिना जाँच तीनों एक साथ न डालें।",
+    "text_hry": "NPK का मतलब ये सै भाई। N नाइट्रोजन, पाधा हरा राखै। P फास्फोरस, जड़ अर फूल बणावै। K पोटाश, दाना अर रोग सहण की ताकत देवै। पैहले मिट्टी जांच करवा, फेर खाद डाल। अंधाधुंध तीनों मत डाल।"
+  },
+  {
+    "id": "watering",
+    "topic": "When and how to water",
+    "text_en": "Water the soil, not the leaves, early in the morning. If the top soil is dry to one finger joint, most crops need water. Wheat usually needs less water than rice. Standing water on wheat, mustard, chickpea, and cotton causes yellow leaves and root rot. Drip or furrow irrigation saves water and keeps leaves dry, which reduces fungal disease.",
+    "text_hi": "सुबह मिट्टी में पानी दें, पत्तियों पर नहीं। ऊपर की मिट्टी एक उँगली तक सूखी हो तो ज्यादातर फसल को पानी चाहिए। गेहूँ को धान से कम पानी चाहिए। गेहूँ, सरसों, चना और कपास में पानी खड़ा रहने से जड़ गलती है। ड्रिप या नाली से सिंचाई पत्तियाँ सूखी रखती है।",
+    "text_hry": "भाई, सुबह-सुबह पानी दे, पत्ते पै नहीं। ऊपर की माटी एक उंगली तक सूखी हो तो पानी दे। गेहूँ म्हं पानी खड़ा ना राख, जड़ गल जावै सै। धान म्हं पानी चाहिए, पर गेहूँ, सरसों अर चना म्हं कम। ड्रिप हो तो और बढ़िया।"
+  },
+  {
+    "id": "leaf-spots",
+    "topic": "Brown or yellow spots on leaves",
+    "text_en": "Brown rings can be early blight, common on tomato and potato. Dark wet patches in cool humid weather can be late blight and spread fast. Scattered small spots are often leaf spot. Yellow curling with whiteflies can be a virus, which sprays do not cure. Remove the worst leaves, avoid evening overhead watering, and take a clear photo to the agriculture officer before buying a spray.",
+    "text_hi": "टमाटर और आलू पर गोल भूरे धब्बे अक्सर अर्ली ब्लाइट होते हैं। ठंड और नमी में गीले काले धब्बे लेट ब्लाइट हो सकते हैं, यह जल्दी फैलता है। छोटे बिखरे धब्बे लीफ स्पॉट हो सकते हैं। पत्तियाँ मुड़कर पीली हों और सफेद मक्खी हो तो वायरस हो सकता है, स्प्रे से वह ठीक नहीं होता। बुरी पत्तियाँ हटाएँ और दवाई से पहले कृषि अधिकारी को फोटो दिखाएँ।",
+    "text_hry": "पत्ते पै गोल भूरे धब्बे हों तो टमाटर-आलू म्हं अर्ली ब्लाइट हो सकै सै। ठंड अर नमी म्हं काले गीले धब्बे जल्दी फैलैं सै। पत्ते मुड़ के पीले हों अर सफेद मक्खी दिखै तो स्प्रे से ठीक नहीं होण वाला। बुरी पत्ती तोड़, शाम न पानी मार, अर दवाई पैहले कृषि अधिकारी न दिखा।"
+  },
+  {
+    "id": "powdery-rust",
+    "topic": "White powder and rust on leaves",
+    "text_en": "White powder that wipes off the leaf is often powdery mildew. Give plants more air, reduce extra nitrogen, and water at the root. Orange or reddish powder, especially under the leaf, is rust. Use a resistant variety, sow on time, and ask locally before using a fungicide. Sulphur is not safe for every crop, so read the label.",
+    "text_hi": "पत्ती पर सफेद पाउडर जो हाथ से मिट जाए, अक्सर पाउडरी मिल्ड्यू होता है। हवा लगने दें, ज्यादा यूरिया न डालें, और जड़ में पानी दें। पत्ती के नीचे नारंगी या लाल पाउडर रतुआ हो सकता है। सही किस्म और समय पर बुवाई करें। सल्फर हर फसल पर सुरक्षित नहीं होता, लेबल पढ़ें।",
+    "text_hry": "पत्ते पै सफेद पाउडर हो अर हाथ लगाण ते मिट जावै, तो अक्सर पाउडरी मिल्ड्यू सै। यूरिया घटा अर हवा लागण दे। पत्ते के नीचे नारंगी पाउडर हो तो रतुआ हो सकै। सही किस्म बो अर दवाई का लेबल पढ़।"
+  },
+  {
+    "id": "soil-ph",
+    "topic": "Soil pH",
+    "text_en": "pH tells you if soil is sour or alkaline. Most field crops prefer about 6 to 7.5. Potato likes a little lower, around 5 to 6.5. If pH is below 5.5, agricultural lime is often used. If pH is above 8, gypsum and compost help more than extra NPK. A lab soil test is better than guessing from a phone app.",
+    "text_hi": "pH बताता है कि मिट्टी खट्टी है या क्षारीय। ज्यादातर फसलों को 6 से 7.5 ठीक रहता है। आलू को थोड़ा कम, करीब 5 से 6.5। 5.5 से कम हो तो अक्सर चूना लगाया जाता है। 8 से ऊपर हो तो जिप्सम और कम्पोस्ट ज्यादा काम के हैं। प्रयोगशाला की जाँच अनुमान से बेहतर है।",
+    "text_hry": "pH ते पता चलै माटी खट्टी सै या खारी। ज्यादातर फसल नै 6 ते 7.5 ठीक रहै। 5.5 ते नीचे हो तो चूना पूछ के डाल। 8 ते ऊपर हो तो जिप्सम अर गोबर की खाद। फोन ते अंदाजा कम, लैब जांच बढ़िया।"
+  },
+  {
+    "id": "rotation",
+    "topic": "Crop rotation",
+    "text_en": "Do not grow the same crop family on the same field every season. After wheat, a pulse such as chickpea or moong adds some nitrogen and breaks pest cycles. Avoid tomato after potato because they share blight. Rotation, clean residue, and a summer plough reduce soil insects and diseases without extra spray.",
+    "text_hi": "एक ही खेत में हर मौसम एक ही परिवार की फसल न लगाएँ। गेहूँ के बाद चना या मूंग जैसी दलहन नाइट्रोजन जोड़ती है और कीट चक्र तोड़ती है। आलू के बाद टमाटर न लगाएँ, दोनों पर झुलसा आम है। फसल बदलना, अवशेष साफ करना और गर्मी की जुताई स्प्रे से सस्ती सुरक्षा है।",
+    "text_hry": "हर बार एक ही फसल उसी खेत म्हं ना बो। गेहूँ के बाद चना या मूंग बो, माटी नै फायदा अर कीड़ा टूटै। आलू के बाद टमाटर ना लगा, दोनों म्हं झुलसा आवै सै। फसल बदलणा स्प्रे ते सस्ता सै।"
+  },
+  {
+    "id": "neem",
+    "topic": "Neem spray for insects",
+    "text_en": "Neem oil can reduce sucking pests such as aphids and whiteflies when the attack is still light. Mix as the product label says, often about 3 to 5 ml per litre of water, and spray in the evening. Do not spray in strong sun or on a stressed, dry crop. Neem does not cure fungal blight or viruses. If caterpillars or disease are already heavy, ask for a specific recommendation.",
+    "text_hi": "नीम का तेल हल्के प्रकोप में चेपा और सफेद मक्खी जैसे रस चूसने वाले कीट घटा सकता है। लेबल के अनुसार मिलाएँ, अक्सर 3 से 5 मिली प्रति लीटर, और शाम को छिड़कें। तेज धूप या प्यासी फसल पर न छिड़कें। नीम झुलसा या वायरस ठीक नहीं करता।",
+    "text_hry": "नीम का तेल हल्के कीड़े, चेपा अर सफेद मक्खी पै काम आवै सै। लेबल देख के करीब 3-5 मिली लीटर पानी म्हं, शाम न छिड़क। दोपहर नै मत मार। नीम ते झुलसा या वायरस ठीक नहीं होण वाला।"
+  },
+  {
+    "id": "rice-wheat",
+    "topic": "Rice and wheat sowing basics",
+    "text_en": "In Haryana, rice nursery is usually raised in May-June and transplanted when seedlings are about 25 to 30 days old. Wheat sowing is commonly from late October to late November. Late wheat needs a shorter-duration variety. Use certified seed, treat seed if the officer advises it, and do not flood wheat the way you flood rice.",
+    "text_hi": "हरियाणा में धान की नर्सरी अक्सर मई-जून में बनती है और 25-30 दिन की पौध रोपी जाती है। गेहूँ की बुवाई आमतौर पर अक्टूबर अंत से नवम्बर अंत तक होती है। देर से बुवाई में कम अवधि की किस्म लें। प्रमाणित बीज लगाएँ। गेहूँ में धान जैसा पानी न खड़ा करें।",
+    "text_hry": "हरियाणा म्हं धान की नर्सरी मई-जून म्हं बणै, 25-30 दिन की पौध लगा। गेहूँ अक्टूबर आखिर ते नवम्बर आखिर तक बो। देरी हो तो छोटी अवधि की किस्म ले। गेहूँ म्हं धान जैसा पानी मत खड़ा राख।"
+  },
+  {
+    "id": "fertilizer-safety",
+    "topic": "How to apply fertilizer safely",
+    "text_en": "Apply fertilizer on moist soil and mix urea into the soil so nitrogen does not escape into the air. Split nitrogen into two or three doses instead of one heavy dose. Keep fertilizer away from tender stems. Wear gloves, wash hands, and store bags away from children, animals, grain, and drinking water. More fertilizer is not faster growth. Extra urea makes plants soft and attractive to pests.",
+    "text_hi": "खाद नम मिट्टी में डालें और यूरिया को मिट्टी में मिलाएँ ताकि नाइट्रोजन हवा में न उड़े। नाइट्रोजन एक बार में नहीं, दो या तीन बार में दें। कोमल तने से दूर रखें। दस्ताने पहनें और थैले बच्चों, पशुओं, अनाज और पीने के पानी से दूर रखें। ज्यादा यूरिया पौधे को नरम और कीड़ों के लिए आसान बना देता है।",
+    "text_hry": "खाद गीली माटी म्हं डाल अर यूरिया नै माटी म्हं मिला दे। एक बार म्हं सारी यूरिया मत डाल, दो-तीन बार म्हं दे। बच्चों अर पशुओं ते दूर राख। ज्यादा यूरिया ते पाधा नरम हो जावै अर कीड़ा लगै सै।"
+  },
+  {
+    "id": "weather-sowing",
+    "topic": "Using the weather before sowing or spray",
+    "text_en": "Do not spray if rain is expected within a few hours. Fungicide and insecticide wash off and pollute water. Avoid spraying in wind above a light breeze. Sow rice when the monsoon is reliable, and avoid wheat irrigation if a western disturbance is about to bring rain. Heat above 35 degrees at wheat flowering can shrink grain. Check the 7-day forecast before irrigation.",
+    "text_hi": "अगर कुछ घंटों में बारिश हो तो स्प्रे न करें। दवा धुल जाती है और पानी गंदा होता है। तेज हवा में स्प्रे न करें। गेहूँ में फूल के समय 35 डिग्री से ऊपर गर्मी दाना छोटा कर सकती है। सिंचाई से पहले सात दिन का मौसम देखें।",
+    "text_hry": "बारिश होण वाली हो तो स्प्रे ना कर, दवाई धुल जावै सै। तेज हवा म्हं भी ना। गेहूँ के फूल पै गर्मी 35 ते ऊपर हो तो दाना छोट्टा रह जावै। पानी देण ते पैहले सात दिन का मौसम देख ले।"
+  },
+  {
+    "id": "schemes",
+    "topic": "Government scheme caution",
+    "text_en": "PM-KISAN and state agriculture schemes change their rules and dates. This app cannot check your eligibility or bank status. Use the official PM-KISAN portal or the district agriculture office. Do not pay an agent who promises to unlock a scheme. Keep your Aadhaar, land record, and bank account name matched.",
+    "text_hi": "पीएम-किसान और राज्य योजनाओं के नियम बदलते रहते हैं। यह ऐप आपकी पात्रता नहीं जाँच सकता। आधिकारिक पोर्टल या जिला कृषि कार्यालय से पूछें। योजना खोलने के नाम पर किसी एजेंट को पैसे न दें। आधार, जमीन के कागज और बैंक नाम मेल खाते होने चाहिए।",
+    "text_hry": "पीएम-किसान के नियम बदलते रहैं सै। ऐ ऐप ते पात्रता पता नहीं चलै। सरकारी पोर्टल या जिला कृषि दफ्तर ते पूछ। एजेंट नै पैसे मत दे। आधार, खेत के कागज अर बैंक का नाम एक जैसा राख।"
+  },
+  {
+    "id": "compost",
+    "topic": "Compost and farmyard manure",
+    "text_en": "Well-rotted farmyard manure or compost, about 2 to 4 tonnes per acre before sowing, improves water holding and soil life. It does not replace a soil test, but it makes chemical fertilizer work better. Do not use fresh dung on a standing crop. It heats the soil and can carry weed seeds. Vermicompost is useful for vegetables in smaller amounts.",
+    "text_hi": "बुवाई से पहले अच्छी सड़ी गोबर की खाद या कम्पोस्ट, करीब 2 से 4 टन प्रति एकड़, मिट्टी की पानी रोकने की शक्ति बढ़ाती है। यह मिट्टी जाँच की जगह नहीं लेती। ताजा गोबर खड़ी फसल में न डालें। सब्जियों में वर्मीकम्पोस्ट कम मात्रा में उपयोगी है।",
+    "text_hry": "बुवाई ते पैहले गली-सड़ी गोबर की खाद 2 ते 4 टन एकड़ डाल। माटी पानी रोकै सै। ताजा गोबर खड़ी फसल म्हं मत डाल, गरमी करै अर घास का बीज आवै। सब्जी म्हं वर्मीकम्पोस्ट थोड़ी-थोड़ी डाल।"
+  },
+  {
+    "id": "harvest",
+    "topic": "Harvest timing for wheat",
+    "text_en": "Harvest wheat when grains are hard and the stem just below the ear has turned yellow. If you harvest too early, grains shrink and stay moist. If you wait too long, grain shatters. Dry grain to about 12 percent moisture before storage. Clean the store, and do not mix new grain with old infested grain.",
+    "text_hi": "गेहूँ तब काटें जब दाना सख्त हो और बाल के नीचे का तना पीला हो। जल्दी काटने पर दाना गीला और छोटा रहता है। देर करने पर दाना झड़ता है। भण्डारण से पहले नमी करीब 12 प्रतिशत करें। कोठी साफ रखें और पुराने कीड़े वाले अनाज के साथ नया अनाज न मिलाएँ।",
+    "text_hry": "गेहूँ तब काट जब दाना सख्त हो जावै अर बाल के नीचे तना पीला हो जावै। जल्दी काट्या तो दाना कच्चा रहै। देर कर दी तो दाना झड़ै। कोठी साफ राख अर पुराने कीड़े वाले अनाज ते नया मिलावे ना।"
+  },
+  {
+    "id": "drip",
+    "topic": "Drip irrigation",
+    "text_en": "Drip irrigation gives water near the root and saves water in cotton, sugarcane, vegetables, and orchards. It also lets you apply small fertilizer doses with irrigation, called fertigation. Filters must be cleaned or the drippers clog. Drip does not suit every flooded rice field. Start with one acre, check soil moisture, and adjust hours instead of copying a neighbour's timer.",
+    "text_hi": "ड्रिप पानी जड़ के पास देता है और कपास, गन्ना, सब्जी और बाग में पानी बचाता है। खाद भी थोड़ी-थोड़ी पानी के साथ दी जा सकती है। फिल्टर साफ न हो तो ड्रिपर बंद हो जाते हैं। भरे हुए धान के खेत के लिए ड्रिप जरूरी नहीं। एक एकड़ से शुरू करें और मिट्टी देखकर समय बदलें।",
+    "text_hry": "ड्रिप ते पानी जड़ के पास मिलै, कपास, गन्ना अर सब्जी म्हं पानी बचै। फिल्टर साफ राख नहीं तो छेद बंद हो जावै। धान के भरे खेत म्हं ड्रिप जरूरी नहीं। पैहले एक एकड़ पै चला अर माटी देख के टाइम राख।"
+  }
+]
